@@ -1,0 +1,23 @@
+Precisa do ã de manhã, do ñ de español e de um travessão no mesmo parágrafo? Deixe tudo a um clique.
+
+O AccentShelf é um seletor gratuito de caracteres especiais para o Chrome. Combine dois idiomas ou escolha um idioma e uma linha de sinais de pontuação, setas ou símbolos matemáticos. Seus favoritos ficam no topo.
+
+Copiar ou inserir
+• Clique em um caractere para copiá-lo. Cole em um documento, uma mensagem ou outro aplicativo.
+• Para inserir diretamente, posicione o cursor em um campo de texto comum, abra o AccentShelf e escolha Inserir. O caractere pode substituir o texto selecionado.
+• Alguns editores, campos incorporados e páginas protegidas bloqueiam a inserção. Confira o campo e use Copiar se necessário. Os campos de senha são ignorados.
+
+Encontre o caractere certo
+• Digite n para encontrar ñ, ń e ň. Experimente também n~, -> ou 1/2.
+• Pesquise por nome Unicode em inglês ou por um código como U+00F1. A visualização ampliada ajuda a distinguir sinais parecidos.
+• Explore 35 conjuntos de letras, incluindo português, espanhol, francês e alemão. Use Aa para alternar entre maiúsculas e minúsculas.
+• Há 13 grupos de símbolos, incluindo moedas, frações, sobrescritos e o alfabeto fonético internacional. A aparência depende das fontes disponíveis.
+
+Personalize seu painel
+• Clique no nome da linha para trocá-la. Use Shift + clique para adicionar ou remover favoritos e Editar para reorganizá-los.
+• Em Meu painel, pressione as teclas de 1 a 8 para usar um favorito. Pressione / para pesquisar e use as setas e Enter.
+• Recentes guarda até 40 caracteres distintos. Você pode limpar a lista ou desativá-la nas configurações.
+
+Funciona offline, sem conta, anúncios ou assinatura. As preferências e os caracteres ficam neste perfil do Chrome. Só a função Inserir verifica o campo ativo. A extensão não lê o texto existente nem a área de transferência. Não há registro de navegação nem análise de uso.
+
+Ao desinstalar a extensão, o Chrome abre uma página de comentários opcional. Você pode fechá-la sem enviar nada.

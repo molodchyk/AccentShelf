@@ -1,0 +1,23 @@
+Potrzebujesz Ł w nazwie Łódź, ñ w español i pauzy w tym samym akapicie? Miej je pod ręką.
+
+AccentShelf to bezpłatne rozszerzenie do wybierania znaków specjalnych w Chrome. Połącz dwa języki lub zestaw jeden język z interpunkcją, strzałkami albo symbolami matematycznymi. Ulubione znaki pozostają na górze.
+
+Kopiowanie i wstawianie
+• Kliknij znak, aby go skopiować, a następnie wklej go do dokumentu, wiadomości lub innej aplikacji.
+• Aby wstawić znak bezpośrednio, ustaw kursor w zwykłym polu tekstowym, otwórz AccentShelf i wybierz Wstaw. Znak może zastąpić zaznaczony tekst.
+• Niektóre edytory, osadzone pola i chronione strony blokują wstawianie. Sprawdź zawartość pola i w razie potrzeby wybierz Kopiuj. Pola haseł są pomijane.
+
+Znajdź odpowiedni znak
+• Wpisz n, aby znaleźć ñ, ń i ň. Wypróbuj też n~, -> lub 1/2.
+• Wyszukuj według angielskiej nazwy Unicode lub kodu, na przykład U+00F1. Powiększony podgląd ułatwia odróżnianie podobnych znaków.
+• Wybieraj spośród 35 zestawów liter, w tym polskiego, hiszpańskiego, niemieckiego i francuskiego. Przycisk Aa zmienia wielkość liter.
+• 13 grup symboli obejmuje między innymi waluty, ułamki, indeksy górne i międzynarodowy alfabet fonetyczny. Wygląd zależy od dostępnych czcionek.
+
+Dostosuj swój zestaw
+• Kliknij nazwę wiersza, aby go zmienić. Przytrzymaj Shift i kliknij znak, aby dodać go do ulubionych lub go usunąć. Opcja Edytuj pozwala zmieniać kolejność.
+• W widoku Mój zestaw wybierz ulubiony znak klawiszem od 1 do 8. Naciśnij /, aby wyszukać znak, a następnie użyj strzałek i klawisza Enter.
+• Lista Ostatnie zapamiętuje do 40 różnych znaków. Możesz ją wyczyścić lub wyłączyć w ustawieniach.
+
+Działa offline, bez konta, reklam i abonamentu. Znaki oraz ustawienia pozostają w tym profilu Chrome. Tylko funkcja Wstaw sprawdza aktywne pole. Rozszerzenie nie czyta istniejącego tekstu ani schowka, nie zapisuje historii przeglądania i nie korzysta z analityki.
+
+Po odinstalowaniu Chrome otwiera opcjonalny formularz opinii. Możesz go zamknąć bez wysyłania odpowiedzi.

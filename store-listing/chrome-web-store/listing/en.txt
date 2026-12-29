@@ -1,0 +1,23 @@
+Need ñ for español, ü for München and an em dash in the same paragraph? Keep them all a click away.
+
+AccentShelf is a free special character picker for Chrome. Keep two languages on one shelf, or pair a language with punctuation, arrows or math symbols. Your favorites stay at the top.
+
+Copy or insert
+• Click a character to copy it. Paste it into a document, message or another app.
+• To type directly, put the cursor in a regular text field, open AccentShelf and choose Insert. Picking a character can replace selected text.
+• Some editors, embedded fields and restricted pages block insertion. Check the field first, then use Copy if needed. Password inputs are skipped.
+
+Find the right mark
+• Type n for ñ, ń and ň. Try n~, -> or 1/2 for a shortcut.
+• Search by an English Unicode name or code such as U+00F1. Check the large preview to tell similar marks apart.
+• Browse 35 letter sets, including Spanish, French, German and Vietnamese. Switch case with Aa.
+• Pick from 13 symbol groups, including currency, fractions, superscripts and IPA. Display depends on your fonts.
+
+Make it yours
+• Choose each row by its name. Shift-click a key to add or remove a favorite. Edit lets you reorder them.
+• Press 1–8 on My shelf for a favorite, / for search, then use the arrows and Enter.
+• Recent remembers up to 40 distinct characters. Clear the list or turn it off in Settings.
+
+The picker works offline without an account, ads or a subscription. Settings and characters stay in this Chrome profile. Insert checks the focused field only when you choose a character in that mode. It does not retrieve the existing text. There is no clipboard reading, browsing log or analytics.
+
+Chrome opens an optional feedback page on removal. You can close it without sending anything.

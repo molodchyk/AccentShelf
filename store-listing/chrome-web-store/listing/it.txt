@@ -1,0 +1,23 @@
+Una é per perché, una ñ per español e un trattino lungo nello stesso paragrafo? Tienili a portata di clic.
+
+AccentShelf è un selettore gratuito di caratteri speciali per Chrome. Abbina due lingue oppure scegli una lingua e una riga di segni di punteggiatura, frecce o simboli matematici. I preferiti restano in alto.
+
+Copia o inserisci
+• Fai clic su un carattere per copiarlo e incollalo in un documento, un messaggio o un’altra app.
+• Per scrivere direttamente, posiziona il cursore in un normale campo di testo, apri AccentShelf e scegli Inserisci. Il carattere può sostituire il testo selezionato.
+• Alcuni editor, campi incorporati e pagine protette bloccano l’inserimento. Controlla il campo e usa Copia se necessario. I campi delle password vengono ignorati.
+
+Trova il simbolo giusto
+• Digita n per vedere ñ, ń e ň. Prova anche n~, -> e 1/2.
+• Cerca per nome Unicode in inglese o codice come U+00F1. L’anteprima ingrandita aiuta a distinguere i segni simili.
+• Esplora 35 gruppi di lettere, tra cui italiano, spagnolo, francese e tedesco. Passa alle maiuscole con Aa.
+• I 13 gruppi di simboli includono valute, frazioni, apici e alfabeto fonetico internazionale. L’aspetto dipende dai caratteri installati.
+
+Personalizza il tuo set
+• Cambia una riga facendo clic sul suo nome. Usa Maiusc + clic per aggiungere o rimuovere un preferito e Modifica per riordinarli.
+• Nella scheda Il mio set premi i tasti da 1 a 8 per usare un preferito. Premi / per cercare, poi usa le frecce e Invio.
+• Recenti memorizza fino a 40 caratteri diversi. Svuota l’elenco o disattivalo nelle impostazioni.
+
+Funziona offline, senza account, pubblicità o abbonamento. Caratteri e impostazioni restano nel profilo Chrome. Solo la funzione Inserisci controlla il campo attivo. AccentShelf non legge il testo esistente né gli appunti. Nessuna cronologia di navigazione o analisi dell’utilizzo.
+
+Dopo la disinstallazione Chrome apre una pagina per i commenti. Puoi chiuderla senza inviare nulla.

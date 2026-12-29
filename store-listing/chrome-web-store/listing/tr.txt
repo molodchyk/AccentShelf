@@ -1,0 +1,23 @@
+Aynı paragrafta yağmur için ğ, español için ñ ve uzun çizgi mi gerekiyor? Hepsini tek tıkla seçin.
+
+AccentShelf, Chrome için ücretsiz bir özel karakter seçicisidir. İki dili aynı rafta tutun veya bir dili noktalama işaretleri, oklar ya da matematik simgeleriyle eşleştirin. Favorileriniz her zaman üstte kalır.
+
+Kopyalayın veya ekleyin
+• Kopyalamak için bir karaktere tıklayın. Karakteri bir belgeye, mesaja veya başka bir uygulamaya yapıştırın.
+• Doğrudan eklemek için imleci normal bir metin alanına getirin, AccentShelf’i açın ve Ekle’yi seçin. Karakter, seçili metnin yerini alabilir.
+• Bazı düzenleyiciler, gömülü alanlar ve korumalı sayfalar eklemeyi engeller. Önce alanı kontrol edin, gerekirse Kopyala’yı kullanın. Parola alanları atlanır.
+
+Doğru karakteri bulun
+• ñ, ń ve ň için n yazın. n~, -> ve 1/2 kısayollarını da deneyin.
+• İngilizce Unicode adına veya U+00F1 gibi bir koda göre arayın. Büyük önizleme benzer işaretleri ayırt etmenizi sağlar.
+• Türkçe, İspanyolca, Almanca ve Fransızca dahil 35 harf kümesine göz atın. Aa ile büyük ve küçük harfler arasında geçiş yapın.
+• 13 simge grubu arasında para birimleri, kesirler, üst simgeler ve uluslararası fonetik alfabe bulunur. Görünüm yazı tiplerinize bağlıdır.
+
+Rafınızı kişiselleştirin
+• Bir satırı değiştirmek için adına tıklayın. Favorilere eklemek veya çıkarmak için Shift tuşuna basılı tutarak tıklayın. Düzenle ile sıralamayı değiştirin.
+• Rafım bölümünde 1–8 tuşlarıyla bir favori seçin. Aramak için / tuşuna basın, ardından ok tuşlarını ve Enter’ı kullanın.
+• Sonlar bölümü en fazla 40 farklı karakteri hatırlar. Listeyi temizleyebilir veya ayarlardan kapatabilirsiniz.
+
+Hesap, reklam veya abonelik olmadan çevrimdışı çalışır. Ayarlar ve karakterler bu Chrome profilinde kalır. Etkin alan yalnızca ekleme sırasında kontrol edilir. Uzantı mevcut metni veya panoyu okumaz, tarama geçmişini kaydetmez ve kullanım analizi yapmaz.
+
+Uzantıyı kaldırdığınızda Chrome isteğe bağlı bir geri bildirim sayfası açar. Hiçbir şey göndermeden kapatabilirsiniz.

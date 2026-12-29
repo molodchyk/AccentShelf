@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AccentShelf</title>
+  <link rel="icon" href="assets/icon-48.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div id="brand">
+        <img src="assets/icon-128.png" width="36" height="36" alt="">
+        <h1>AccentShelf</h1>
+      </div>
+      <div id="modes" role="group">
+        <button id="copy" data-key="copy">Copy</button>
+        <button id="insert" data-key="insert">Insert</button>
+      </div>
+      <button id="settings" class="icon" aria-expanded="false" aria-controls="preferences" aria-label="Settings"></button>
+    </header>
+    <div id="failure" role="alert" hidden><span></span><button></button></div>
+    <section id="preferences" hidden></section>
+    <div id="picker">
+      <div id="sample" hidden><span></span><output>Espa<mark>▏</mark>ol</output></div>
+      <div id="lookup" role="search">
+        <input id="query" type="text" spellcheck="false" maxlength="96" enterkeyhint="go"
+          autocapitalize="off" autocomplete="off" autocorrect="off" aria-controls="content" aria-label="Search">
+        <kbd aria-hidden="true">/</kbd>
+        <button id="erase" class="icon" hidden aria-label="Clear search"></button>
+      </div>
+      <nav id="categories">
+        <button data-key="shelf">My shelf</button>
+        <button data-key="accents">Accents</button>
+        <button data-key="symbols">Symbols</button>
+        <button data-key="recent">Recent</button>
+      </nav>
+      <main id="content"></main>
+      <div id="notice" role="alert" hidden><span></span><button id="fallback"></button><button id="dismiss" class="icon"></button></div>
+      <footer>
+        <span id="preview" class="glyph" aria-hidden="true"></span>
+        <div id="detail"><div id="name" lang="en"></div><div id="code"></div></div>
+        <div id="reorder" hidden><button class="icon" id="left"></button><button class="icon" id="right"></button></div>
+        <button id="star" class="icon"></button>
+        <button id="use"></button>
+      </footer>
+    </div>
+    <span id="announce" role="status" class="sr"></span>
+  </div>
+</body>
+</html>

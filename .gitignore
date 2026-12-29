@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+output/
+playwright-report/
+.DS_Store
+Thumbs.db
+desk.app.json
+*.log
+.env*
+*.pem
+*.key
+*.tmp

@@ -1,0 +1,23 @@
+Ein ñ für español, ein ü für München und ein Gedankenstrich im selben Absatz? Lege alle drei auf deine Zeichenleiste.
+
+Mit AccentShelf kannst du in Chrome Sonderzeichen und Buchstaben mit Akzenten kopieren oder direkt einfügen. Kombiniere zwei Sprachen oder wähle für eine der beiden Reihen Satzzeichen, Pfeile oder mathematische Symbole. Deine Favoriten stehen ganz oben.
+
+Kopieren oder einfügen
+• Klicke auf ein Zeichen und füge es aus der Zwischenablage in dein Dokument, eine Nachricht oder eine andere App ein.
+• Für direktes Einfügen setzt du den Cursor in ein normales Textfeld. Öffne AccentShelf, wähle „Einfügen“ und klicke auf ein Zeichen. Markierter Text wird dabei ersetzt.
+• Manche Editoren, eingebettete Felder und geschützte Seiten blockieren das Einfügen. Prüfe das Feld und nutze bei Bedarf „Kopieren“. Passwortfelder werden übersprungen.
+
+Zeichen finden
+• Tippe n für ñ, ń und ň. Auch n~, -> und 1/2 funktionieren.
+• Suche nach einem englischen Unicode-Namen oder einem Code wie U+00F1. Die große Vorschau hilft dir, ähnliche Zeichen zu unterscheiden.
+• Wähle aus 35 Buchstabensätzen, darunter Spanisch, Französisch, Deutsch und Vietnamesisch. Aa wechselt zwischen Groß- und Kleinschreibung.
+• 13 Symbolgruppen enthalten unter anderem Währungen, Brüche, Hochzahlen und Lautschrift. Die Darstellung hängt von den verfügbaren Schriften ab.
+
+Deine Leiste
+• Klicke auf den Namen einer Reihe, um sie zu ändern. Mit Umschalt-Klick kannst du Favoriten hinzufügen oder entfernen. „Bearbeiten“ ändert die Reihenfolge.
+• Mit 1–8 wählst du auf „Meine Leiste“ die ersten acht Favoriten. Die Taste / öffnet die Suche. Navigiere mit den Pfeiltasten und bestätige mit Enter.
+• „Zuletzt“ merkt sich bis zu 40 unterschiedliche Zeichen. Du kannst die Liste leeren oder in den Einstellungen abschalten.
+
+Kostenlos und offline, ohne Konto, Werbung oder Abo. Die Einstellungen und Zeichen bleiben im Chrome-Profil. Nur beim direkten Einfügen prüft AccentShelf das aktive Textfeld. Der vorhandene Text und die Zwischenablage werden nicht ausgelesen. Kein Browserverlauf, keine Nutzungsanalyse.
+
+Bei der Deinstallation öffnet Chrome eine freiwillige Feedbackseite. Du kannst sie einfach schließen.

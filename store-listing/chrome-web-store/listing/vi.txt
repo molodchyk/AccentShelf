@@ -1,0 +1,23 @@
+Bạn cần ữ trong chữ, ñ trong español và dấu gạch ngang dài trong cùng một đoạn văn? Hãy đặt chúng ngay trên khay ký tự.
+
+AccentShelf là tiện ích miễn phí giúp bạn tìm và chèn ký tự đặc biệt trong Chrome. Đặt hai bộ chữ trên cùng một khay hoặc kết hợp một ngôn ngữ với dấu câu, mũi tên hay ký hiệu toán học. Ký tự yêu thích luôn nằm ở đầu khay.
+
+Sao chép hoặc chèn
+• Nhấp vào ký tự để sao chép rồi dán vào tài liệu, tin nhắn hay ứng dụng khác.
+• Để chèn trực tiếp, đặt con trỏ vào ô văn bản thông thường, mở AccentShelf và chọn Chèn. Ký tự có thể thay thế phần văn bản đang chọn.
+• Một số trình soạn thảo, ô nhúng và trang được bảo vệ có thể chặn thao tác chèn. Hãy xem lại ô rồi chọn Sao chép nếu cần. Tiện ích bỏ qua ô mật khẩu.
+
+Tìm đúng ký tự
+• Gõ n để tìm ñ, ń và ň. Bạn cũng có thể thử n~, -> hoặc 1/2.
+• Tìm theo tên Unicode bằng tiếng Anh hoặc theo mã như U+00F1. Hình xem trước cỡ lớn giúp bạn phân biệt các dấu giống nhau.
+• Chọn trong 35 bộ chữ, bao gồm tiếng Việt, tiếng Pháp, tiếng Tây Ban Nha và tiếng Đức. Dùng Aa để đổi chữ hoa và chữ thường.
+• 13 nhóm ký hiệu gồm tiền tệ, phân số, chỉ số trên và bảng phiên âm quốc tế. Cách hiển thị tùy thuộc vào phông chữ có sẵn.
+
+Tùy chỉnh khay
+• Nhấp vào tên hàng để thay đổi bộ ký tự. Giữ Shift rồi nhấp để thêm hoặc bỏ mục yêu thích. Chọn Sửa để sắp xếp lại.
+• Trong Khay của tôi, nhấn phím từ 1 đến 8 để dùng mục yêu thích. Nhấn / để tìm kiếm, sau đó dùng phím mũi tên và Enter.
+• Mục Gần đây lưu tối đa 40 ký tự khác nhau. Bạn có thể xóa danh sách hoặc tắt tính năng này trong phần cài đặt.
+
+Tiện ích hoạt động ngoại tuyến, không cần tài khoản, không quảng cáo hay thu phí định kỳ. Cài đặt và ký tự được lưu trong hồ sơ Chrome này. Chỉ khi bạn chèn ký tự, tiện ích mới kiểm tra ô đang dùng. AccentShelf không đọc văn bản có sẵn hay nội dung khay nhớ tạm, không ghi lịch sử duyệt web và không theo dõi mức sử dụng.
+
+Khi bạn gỡ tiện ích, Chrome sẽ mở trang góp ý tự nguyện. Bạn có thể đóng trang mà không gửi gì.

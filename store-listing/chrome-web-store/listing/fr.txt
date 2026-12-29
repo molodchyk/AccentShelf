@@ -1,0 +1,23 @@
+Un é pour café, un ñ pour español et un tiret cadratin dans la même phrase ? Gardez-les à portée de clic.
+
+AccentShelf est une palette gratuite de caractères spéciaux pour Chrome. Réunissez deux langues ou associez une langue à des signes de ponctuation, des flèches ou des symboles mathématiques. Vos favoris restent en haut.
+
+Copier ou insérer
+• Cliquez sur un caractère pour le copier, puis collez-le dans un document, un message ou une autre application.
+• Pour écrire directement, placez le curseur dans un champ de texte classique, ouvrez AccentShelf et choisissez Insérer. Le caractère peut remplacer le texte sélectionné.
+• Certains éditeurs, champs intégrés et pages protégées empêchent l’insertion. Vérifiez le champ et utilisez Copier si nécessaire. Les champs de mot de passe sont ignorés.
+
+Trouver le bon signe
+• Tapez n pour voir ñ, ń et ň. Essayez aussi n~, -> ou 1/2.
+• Recherchez un nom Unicode en anglais ou un code comme U+00F1. L’aperçu agrandi aide à distinguer les signes proches.
+• Parcourez 35 jeux de lettres, dont le français, l’espagnol, l’allemand et le vietnamien. Aa permet de passer aux majuscules.
+• Les 13 groupes de symboles comprennent les devises, les fractions, les exposants et l’alphabet phonétique international. Le rendu dépend des polices disponibles.
+
+Personnaliser la palette
+• Cliquez sur le nom d’une rangée pour la changer. Maj + clic ajoute ou retire un favori. Utilisez Modifier pour réorganiser vos favoris.
+• Dans Ma palette, les touches 1 à 8 activent les premiers favoris. Appuyez sur / pour rechercher, puis utilisez les flèches et Entrée.
+• Récents mémorise jusqu’à 40 caractères distincts. Vous pouvez vider la liste ou la désactiver dans les paramètres.
+
+La palette fonctionne hors ligne, sans compte, publicité ni abonnement. Les réglages et caractères restent dans ce profil Chrome. Seule l’insertion vérifie le champ actif. AccentShelf ne lit ni le texte existant ni le presse-papiers et ne suit pas votre navigation. Aucun service d’analyse.
+
+À la désinstallation, Chrome ouvre une page d’avis facultative. Vous pouvez la fermer sans rien envoyer.

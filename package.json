@@ -1,0 +1,34 @@
+{
+  "name": "accentshelf",
+  "description": "A personal keyboard of special characters, accent marks and symbols for Chrome.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "repository": "https://github.com/molodchyk/AccentShelf",
+  "engines": { "node": ">=22.15" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "package": "npm test && npm run build",
+    "test:browser": "node test/browser.mjs",
+    "test:toolbar": "node test/toolbar.mjs",
+    "test:fields": "node test/fields.mjs",
+    "test:all": "npm run package && npm run test:browser && npm run test:toolbar && npm run test:fields && npm run test:languages && npm run test:accessibility",
+    "test:media": "node test/media.mjs",
+    "test:languages": "node test/languages.mjs",
+    "test:accessibility": "node test/accessibility.mjs",
+    "test:feedback": "node test/feedback.mjs",
+    "media": "node scripts/media.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/source-serif-4": "6.0.2",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "jszip": "3.10.1",
+    "lucide": "0.577.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0"
+  }
+}
