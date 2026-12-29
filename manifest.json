@@ -3,7 +3,7 @@
   "name": "__MSG_name__",
   "short_name": "AccentShelf",
   "description": "__MSG_description__",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minimum_chrome_version": "120",
   "default_locale": "en",
   "incognito": "not_allowed",

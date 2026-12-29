@@ -6,7 +6,7 @@ permission.activeTab:
 After the user opens the toolbar action, Insert uses the active tab ID and temporary access to address that one tab. The user picks a character to insert into the focused field. Copy and search need no website access. No URLs or browsing logs are read or saved.
 
 permission.scripting:
-Insert runs one packaged function on demand. It checks focus, editability and selection boundaries in a supported input, textarea or simple editor, then inserts the chosen character and reports a success flag. It skips password fields. It does not retrieve the text or leave a listener running on the page.
+Insert runs one packaged function on demand. It checks focus, editability and selection boundaries in a supported input, textarea or simple editor, then offers the chosen character to that editor. It stops on cancellation or a moved caret. Otherwise it asks Chrome to insert the character and returns a success flag. It skips password fields. It does not retrieve the text or leave a listener running on the page.
 
 permission.storage:
 Chrome local storage keeps favorites, the two selected sets, capitalization, language, mode, theme and save revisions across popup openings and browser restarts. A local list of up to 40 recent characters can be cleared or disabled. It saves no queries, site addresses or document text.

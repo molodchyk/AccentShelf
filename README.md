@@ -35,7 +35,7 @@ The catalog includes 35 letter sets, 13 symbol groups and a searchable selection
 
 Try a text input, textarea or simple editable HTML field. Standard text fields in an open shadow root or same-origin frame can also work. Choose **Copy** for a desktop app, a PDF viewer, a browser page, a protected frame or an editor that handles text in its own way. Password inputs and some sensitive autocomplete fields are skipped. This is a picker for ordinary text. Keep secrets out of it.
 
-An Insert result confirms that the browser reported the expected edit event. A site may still transform or discard it. If Chrome cannot confirm the edit, check the text before copying and pasting. The picker never retries insertion automatically.
+Starting in 1.0.1, Insert first proposes the edit with a cancelable `beforeinput` event. If the editor cancels it, changes the caret, or handles the input itself, AccentShelf stops. An Insert result confirms that the browser reported the expected edit event. A site may still transform or discard it. If Chrome cannot confirm the edit, check the text before copying and pasting. The picker never retries insertion automatically.
 
 ## Storage and access
 
@@ -45,7 +45,7 @@ The [manifest](manifest.json) requests three permissions.
 - **scripting** runs the [local insertion function](src/insert.js) once when you pick a character in Insert. No persistent content script or blanket site permission is used.
 - **storage** keeps your chosen rows, capitalization, favorites, mode, interface language, appearance and optional recent changes under `chrome.storage.local["shelf.v1"]` in the current Chrome profile. The [worker](src/worker.js) merges changes in order, checks stored values, and recognizes a repeated operation after an interrupted save. The popup shows a retry option on failure. Search text stays in memory.
 
-You can inspect the saved choices by reopening the picker in the same profile. They remain through updates with the same extension ID. Removing the extension clears Chrome’s copy. An optional [feedback page](https://molodchyk.com/extensions/uninstall/#product=accentshelf&source=chrome&version=1.0.0&lang=en) opens on removal. No response is sent unless you submit the form. See the [privacy policy](PRIVACY.md).
+You can inspect the saved choices by reopening the picker in the same profile. They remain through updates with the same extension ID. Removing the extension clears Chrome’s copy. An optional [feedback page](https://molodchyk.com/extensions/uninstall/#product=accentshelf&source=chrome&version=1.0.1&lang=en) opens on removal. No response is sent unless you submit the form. See the [privacy policy](PRIVACY.md).
 
 ## Try a release locally
 
@@ -61,7 +61,7 @@ npm ci --ignore-scripts
 npm run package
 ```
 
-This runs unit tests and creates `build/chrome`, `dist/accentshelf-1.0.0.zip`, `dist/AccentShelf.html` and `dist/SHA256SUMS.txt`. The [build script](scripts/build.mjs) checks the ZIP contents, CRCs and individual files. It writes the package inventory to `build/checks/package.json`. Only explicitly listed runtime files are included. Keep other files out of the unpacked build folder.
+This runs unit tests and creates `build/chrome`, `dist/accentshelf-1.0.1.zip`, `dist/AccentShelf.html` and `dist/SHA256SUMS.txt`. The [build script](scripts/build.mjs) checks the ZIP contents, CRCs and individual files. It writes the package inventory to `build/checks/package.json`. Only explicitly listed runtime files are included. Keep other files out of the unpacked build folder.
 
 ```sh
 npx playwright install chromium
@@ -69,7 +69,7 @@ npm run test:all
 npm run test:media
 ```
 
-The browser tests use separate Playwright profiles and synthetic pages. The toolbar tests use Chromium’s extension test API within a temporary pipe-connected browser. They exercise real browser actions, clipboard and field behavior. The restart test retains a disposable test profile in the system temporary directory. Screenshots and reports go to `output/browser` unless `ACCENTSHELF_OUTPUT` is set. The optional `npm run test:feedback` removes only the test installation in a separate disposable browser. It opens the public feedback page and blocks all writes and third-party requests.
+The browser tests use separate Playwright profiles and synthetic pages. The toolbar tests use Chromium’s extension test API within a temporary pipe-connected browser. They exercise real browser actions, clipboard, undo and field behavior, including editors that cancel or handle their own changes. The restart test retains a disposable test profile in the system temporary directory. Screenshots and reports go to `output/browser` unless `ACCENTSHELF_OUTPUT` is set. The optional `npm run test:feedback` removes only the test installation in a separate disposable browser. It opens the public feedback page and blocks all writes and third-party requests.
 
 To reproduce the listing panels, run `npm run media` after building, or `node scripts/media.mjs en --promo` for one locale and both promotional tiles. Captures use the packaged popup. Font fallback can vary across operating systems. Media is separate from the extension.
 
